@@ -1,6 +1,8 @@
 # CanvasArt - Digital Art Gallery
 
 A complete digital art gallery website that allows artists to showcase their artwork online with a secure admin panel. Built with PHP, MySQL, HTML, CSS, and JavaScript.
+<img width="625" height="304" alt="image" src="https://github.com/user-attachments/assets/f28ef2aa-e04f-4c4d-bc42-f847dffe85e4" />
+
 
 ---
 
