@@ -16,7 +16,9 @@ A complete digital art gallery website that allows artists to showcase their art
 - About page with gallery mission and vision
 - Contact form with database storage
 - Fully responsive (desktop, tablet, mobile)
-- <img width="625" height="304" alt="image" src="https://github.com/user-attachments/assets/b1e43d9f-f644-40af-a851-c9090122ff6e" />
+  <img width="625" height="304" alt="image" src="https://github.com/user-attachments/assets/b1e43d9f-f644-40af-a851-c9090122ff6e" />
+  <img width="597" height="276" alt="image" src="https://github.com/user-attachments/assets/4e8819fe-1138-4254-bc06-c2a33da82e5e" />
+
 
 
 ### Admin Panel
